@@ -25,7 +25,7 @@ const startups = [
       'QAVELYO est un écosystème numérique conçu pour répondre à des besoins concrets à travers des produits et services technologiques accessibles.',
     details:
       'La plateforme propose notamment QAVELYO CV, un créateur de CV professionnel avec téléchargement PDF ; QAVELYO Link, une page personnalisable pour centraliser et partager ses liens ; et QAVELYO Share, un outil de transfert de fichiers entre appareils sans inscription ni câble.',
-    image: '/images/logo.webp',
+    image: 'public/images/qavelyo.webp',
     technologies: [
       'QAVELYO CV',
       'QAVELYO Link',
