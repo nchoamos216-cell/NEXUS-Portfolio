@@ -1,16 +1,38 @@
-# React + Vite
+# NEXUS Portfolio — Personal Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Welcome to my personal portfolio.
 
-Currently, two official plugins are available:
+NEXUS Portfolio is a web project designed to showcase my professional profile, technical skills, projects and work as a Full Stack Developer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About Me
 
-## React Compiler
+I'm Amos N'cho, a Software Engineer and Full Stack Developer based in Abidjan, Côte d'Ivoire.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I build web applications and digital solutions, with an interest in SaaS platforms and modern web technologies.
 
-## Expanding the Oxlint configuration
+## Technologies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React
+- JavaScript
+- Vite
+- CSS
+- HTML
+
+## Portfolio Objectives
+
+- Present my professional profile.
+- Showcase my projects and achievements.
+- Highlight my technical skills.
+- Provide a way to connect with me professionally.
+
+## Developer
+
+**Amos N'cho**
+
+- GitHub: [nchoamos216-cell](https://github.com/nchoamos216-cell)
+- LinkedIn: [Amos N'cho](https://www.linkedin.com/in/amos-n-cho-140436409)
+- Email: nchoamos216@gmail.com
+
+---
+
+Built with React and Vite in Côte d'Ivoire 🇨🇮
